@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Serveurs d'Hébergement - Solutions Web</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(to bottom, #1a1a2e, #2d1b69); /* couleur primaire sombre */
+  color: #e0e0e0;
+}
+
+header {
+  background: linear-gradient(to bottom, #1a1a2e, #2d1b69);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+  font-weight: 700;
+  color: #c80b2e; /* titre rouge */
+}
+
+header p {
+  margin: 10px 0 0 0;
+  font-weight: 300;
+  opacity: 0.9;
+  color: #f2f2f2;
+}
+
+nav {
+  background: linear-gradient(to bottom, #1a1a2e, #2d1b69);
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav a {
+  color: #c80b2e;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1em;
+  transition: all 0.3s ease;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background: #c80b2e33; /* léger survol rouge transparent */
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+section {
+  padding: 40px;
+  margin: 30px auto;
+  max-width: 800px;
+  background: linear-gradient(to bottom, #1a1a2e, #2d1b69);
+  color: #ededed;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-top: 0;
+  font-size: 2em;
+  font-weight: 700;
+  color: #c80b2e; /* titres en rouge */
+  border-bottom: 2px solid #c80b2e;
+  padding-bottom: 10px;
+}
+
+section p {
+  line-height: 1.6;
+  font-weight: 300;
+}
+
+ul {
+  font-weight: 300;
+  line-height: 2;
+  padding-left: 20px;
+}
+
+.info {
+  background: #c80b2e11; /* léger rouge transparent pour info */
+  padding: 20px;
+  border-left: 5px solid #c80b2e;
+  border-radius: 10px;
+  margin-top: 20px;
+  color: #fff;
+}
+
+.schema {
+  background: #c80b2e11;
+  border-radius: 12px;
+  padding: 30px 20px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.schema-step {
+  display: inline-block;
+  background: linear-gradient(135deg, #c80b2e, #8b0000); /* rouge dégradé */
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95em;
+  margin: 6px 0;
+  width: 80%;
+  max-width: 400px;
+}
+
+.schema-arrow {
+  display: block;
+  text-align: center;
+  font-size: 1.4em;
+  color: #c80b2e;
+}
+
+pre {
+  background: #c80b2e11;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+  margin-top: 20px;
+  color: #fff;
+}
+
+code {
+  font-family: 'Courier New', monospace;
+  color: #fff;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #c80b2e, #8b0000);
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Serveurs d'Hébergement - Solutions Web</h1>
+  <p>Infrastructure essentielle pour la disponibilité et la performance de vos sites web</p>
+</header>
+
+<nav>
+  <a href="#intro">Introduction</a>
+  <a href="#types">Types de serveurs</a>
+  <a href="#fonctionnement">Fonctionnement</a>
+  <a href="#avantages">Avantages</a>
+  <a href="#exemples">Exemples</a>
+  <a href="#resume">Résumé</a>
+  <a href="#conclusion">Conclusion</a>
+</nav>
+
+<section id="intro">
+<h2>INTRODUCTION</h2>
+<p>
+Dans l'ère numérique actuelle, les serveurs d'hébergement constituent le socle invisible mais essentiel de l'internet. Ces puissants ordinateurs dédiés stockent, traitent et distribuent les données de millions de sites web, applications et services en ligne. Sans eux, le web tel que nous le connaissons n'existerait pas.
+</p>
+<p>
+Les serveurs d'hébergement peuvent être physiques (dans des data centers) ou virtuels (cloud computing), offrant des solutions adaptées aux besoins de chaque entreprise, du petit site personnel à la plateforme mondiale.
+</p>
+<div class="info">
+<h3>Bon à savoir</h3>
+<p>
+Le marché de l'hébergement web représente plus de 200 milliards de dollars annuellement, avec une croissance continue due à l'explosion du e-commerce et des services cloud.
+</p>
+</div>
+</section>
+
+<section id="types">
+<h2>TYPES DE SERVEURS D'HÉBERGEMENT</h2>
+<ul>
+<li><strong>Serveur dédié</strong> : Machine physique entière louée à un client unique, offrant contrôle total et performances maximales.</li>
+<li><strong>Serveur virtuel privé (VPS)</strong> : Partie d'un serveur physique isolée via virtualisation, offrant un compromis entre coût et contrôle.</li>
+<li><strong>Hébergement mutualisé</strong> : Plusieurs sites web sur le même serveur, solution économique pour les petits sites.</li>
+<li><strong>Cloud computing</strong> : Ressources informatiques à la demande via internet, avec scalabilité automatique.</li>
+<li><strong>Serveur bare metal</strong> : Serveur physique sans système d'exploitation préinstallé, pour configurations personnalisées.</li>
+<li><strong>CDN (Content Delivery Network)</strong> : Réseau de serveurs distribués géographiquement pour accélérer la livraison de contenu.</li>
+</ul>
+</section>
+
+<section id="fonctionnement">
+<h2>FONCTIONNEMENT D'UN SERVEUR D'HÉBERGEMENT</h2>
+<p>
+Le fonctionnement d'un serveur d'hébergement suit un processus structuré depuis la demande client jusqu'à la livraison du contenu.
+</p>
+<ol>
+<li><strong>Demande DNS</strong> : Le navigateur résout le nom de domaine en adresse IP via les serveurs DNS.</li>
+<li><strong>Connexion TCP</strong> : Établissement d'une connexion sécurisée (HTTPS) entre le client et le serveur.</li>
+<li><strong>Traitement de la requête</strong> : Le serveur web (Apache, Nginx) analyse la requête et route vers l'application appropriée.</li>
+<li><strong>Exécution du code</strong> : PHP, Node.js ou autre langage traite la logique métier et interroge la base de données si nécessaire.</li>
+<li><strong>Génération de la réponse</strong> : Création du contenu HTML/CSS/JS et envoi au client avec les ressources statiques.</li>
+</ol>
+<div class="info">
+<h3>Bon à savoir</h3>
+<p>
+Un serveur moderne peut traiter des milliers de requêtes simultanément grâce à la virtualisation, la mise en cache et l'équilibrage de charge.
+</p>
+</div>
+</section>
+
+<section id="avantages">
+<h2>AVANTAGES ET INCONVÉNIENTS</h2>
+<p><strong>Avantages :</strong></p>
+<ul>
+<li>Disponibilité 24/7 des services en ligne</li>
+<li>Scalabilité selon les besoins (cloud)</li>
+<li>Sécurité renforcée dans les data centers</li>
+<li>Sauvegarde automatique des données</li>
+<li>Support technique professionnel</li>
+</ul>
+<p><strong>Inconvénients :</strong></p>
+<ul>
+<li>Coûts récurrents d'abonnement</li>
+<li>Dépendance vis-à-vis du fournisseur</li>
+<li>Risques de downtime (maintenance, pannes)</li>
+<li>Complexité de migration entre hébergeurs</li>
+<li>Contraintes de configuration parfois limitantes</li>
+</ul>
+</section>
+
+<section id="exemples">
+<h2>EXEMPLES D'UTILISATION</h2>
+<ul>
+<li>🌐 Sites web d'entreprises et e-commerce</li>
+<li>📧 Serveurs de messagerie (Gmail, Outlook)</li>
+<li>🎮 Serveurs de jeux en ligne (Minecraft, Fortnite)</li>
+<li>📱 Applications mobiles et APIs REST</li>
+<li>💾 Stockage cloud (Dropbox, Google Drive)</li>
+<li>🎥 Streaming vidéo (Netflix, YouTube)</li>
+</ul>
+</section>
+
+<section id="resume">
+<h2>RÉSUMÉ VISUEL</h2>
+<div class="schema">
+<div class="schema-step">🌐 Demande client (navigateur)</div>
+<span class="schema-arrow">↓</span>
+<div class="schema-step">🔍 Résolution DNS</div>
+<span class="schema-arrow">↓</span>
+<div class="schema-step">🔗 Connexion TCP/HTTPS</div>
+<span class="schema-arrow">↓</span>
+<div class="schema-step">⚙️ Traitement de la requête</div>
+<span class="schema-arrow">↓</span>
+<div class="schema-step">📤 Réponse et contenu</div>
+</div>
+</section>
+
+<section id="conclusion">
+<h2>CONCLUSION</h2>
+<p>
+Les serveurs d'hébergement sont les piliers invisibles du monde numérique moderne. Qu'il s'agisse d'un petit blog personnel ou d'une plateforme mondiale, choisir le bon hébergement est crucial pour la performance, la sécurité et la disponibilité de tout service en ligne.
+</p>
+<p>
+Avec l'essor du cloud computing et des technologies de virtualisation, les options d'hébergement n'ont jamais été aussi flexibles et accessibles, permettant à toute entreprise de trouver la solution adaptée à ses besoins et à son budget.
+</p>
+<div class="info">
+<h3>À retenir</h3>
+<p>
+Un bon hébergement n'est pas seulement une question de puissance — c'est un équilibre entre performance, sécurité, scalabilité et coût. La clé du succès réside dans le choix de la bonne architecture pour votre projet.
+</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 - Présentation Serveurs d'Hébergement - Solutions Web</p>
+</footer>
+
+</body>
+</html>
